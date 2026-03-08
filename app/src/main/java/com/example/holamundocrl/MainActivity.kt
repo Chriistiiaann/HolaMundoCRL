@@ -24,7 +24,7 @@ class MainActivity : ComponentActivity() {
             HolaMundoCRLTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "World",
+                        name = "Christian",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -37,7 +37,7 @@ class MainActivity : ComponentActivity() {
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Surface(color = Color.Green) {
         Text(
-            text = "Hello $name!",
+            text = "Hello $name!", /*Christian Rodríguez Lara*/
             modifier = modifier.padding(24.dp)
         )
     }
@@ -48,6 +48,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     HolaMundoCRLTheme {
-        Greeting("World")
+        Greeting("Christian") /*Christian Rodríguez Lara*/
     }
 }
